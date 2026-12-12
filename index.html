@@ -64,9 +64,9 @@
 <div class="modal" id="adminModal"><div class="modal-box"><button class="close" onclick="closeModal('adminModal')">×</button><div id="adminContent"></div></div></div>
 <div class="modal" id="menuModal"><div class="modal-box"><button class="close" onclick="closeModal('menuModal')">×</button><h2>VAELRON</h2><p><a href="#collections" onclick="closeModal('menuModal')">Collections</a></p><p><a href="#shop" onclick="closeModal('menuModal')">Shop</a></p><p><a href="#about" onclick="closeModal('menuModal')">Our story</a></p><p><a href="#contact" onclick="closeModal('menuModal')">Contact</a></p></div></div>
 <script>
-const UPI_ID='7995066031@kotak';
+const UPI_ID='7995066031@upi';
 const DELIVERY=100;
-// Optional automatic email alert for every confirmed order: get a free access key at web3forms.com (enter your email) and paste it between the quotes.
+// Optional automatic email alert for every confirmed order: get a freeccess key at web3forms.com (enter your email) and paste it between the quotes.
 const NOTIFY_KEY='';
 function cartSub(){return cart.reduce((n,x)=>n+(products.find(p=>p.id===x.id)?.price||0)*x.qty,0)}
 const ADMIN_PASSWORD='shreeji';
